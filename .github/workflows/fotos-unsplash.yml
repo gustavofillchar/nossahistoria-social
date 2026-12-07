@@ -1,7 +1,7 @@
 name: Fotos do Unsplash (sob demanda)
 
-# Não publica nada. Só baixa fotos para usar nos reels.
-# Uso: edite fotos/pedidos.json  {"nome": {"query": "couple holding hands sunset", "orientation": "portrait", "n": 4}}
+# Não publica nada. Só baixa fotos para os testes.
+# Uso: edite fotos/pedidos.json  {"nome": {"query": "mountain landscape", "orientation": "portrait", "n": 4}}
 # e dê push. As fotos caem em fotos/<nome>-1.jpg ... e os créditos em fotos/creditos.json.
 on:
   push:
@@ -23,7 +23,7 @@ jobs:
           python3 - <<'PY'
           import json, os, urllib.parse, urllib.request
           key = os.environ["UNSPLASH_ACCESS_KEY"]
-          H = {"Authorization": f"Client-ID {key}", "Accept-Version": "v1", "User-Agent": "nossahistoria bot"}
+          H = {"Authorization": f"Client-ID {key}", "Accept-Version": "v1", "User-Agent": "study-bot"}
           def get(url, headers=H):
               return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60).read()
           pedidos = json.load(open("fotos/pedidos.json"))
@@ -46,14 +46,14 @@ jobs:
                   except Exception:
                       pass
                   url = ph["urls"]["raw"] + "&w=1600&q=85&fm=jpg"
-                  open(f"fotos/{nome}-{i}.jpg", "wb").write(get(url, {"User-Agent": "nossahistoria bot"}))
+                  open(f"fotos/{nome}-{i}.jpg", "wb").write(get(url, {"User-Agent": "study-bot"}))
                   creditos[f"{nome}-{i}"] = {"id": ph["id"], "autor": ph["user"]["name"],
                                              "link": ph["links"]["html"], "descricao": ph.get("alt_description")}
           json.dump(creditos, open(cred_path, "w"), indent=1, ensure_ascii=False)
           PY
       - name: Salvar no repositório
         run: |
-          git config user.name "nossahistoria-bot"
+          git config user.name "study-bot"
           git config user.email "actions@users.noreply.github.com"
           git add fotos
           git diff --cached --quiet || (git commit -m "Fotos do Unsplash" && git pull --rebase -q && git push)

@@ -1,6 +1,6 @@
-"""Publica um post do @nossahistoria.a2 no Instagram pela API oficial.
+"""Envia mídias para a API de publicação (projeto de estudos).
 
-Sem agendamento: publica o post indicado em posts/gatilho.json (ou passado em --slug),
+Sem agendamento: processa o post indicado em posts/gatilho.json (ou passado em --slug),
 na hora em que o workflow roda.
 
 Uso:
@@ -71,7 +71,7 @@ def api(method, path, **params):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        sys.exit(f"Erro da API do Instagram em {path}: {e.read().decode(errors='replace')}")
+        sys.exit(f"Erro da API em {path}: {e.read().decode(errors='replace')}")
 
 
 def wait_ready(cid):
@@ -137,9 +137,9 @@ def publish_stories(post, log, uid, urls, dry_run):
         print(f"Story {k}/{len(urls)} publicado")
         time.sleep(3)
     if dry_run:
-        print(f"Teste ok: {len(urls)} stories aceitos pelo Instagram, mas NÃO publicados (dry run).")
+        print(f"Teste ok: {len(urls)} stories aceitos pela API, mas NÃO publicados (dry run).")
         return
-    log[post["slug"]] = {"media_ids": links, "permalink": f"https://www.instagram.com/stories/{post.get('handle', 'nossahistoria.a2')}/",
+    log[post["slug"]] = {"media_ids": links, "permalink": f"https://www.instagram.com/stories/{post.get('handle', '')}/",
                          "published_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     json.dump(log, open(LOG, "w"), indent=1, ensure_ascii=False)
     print(f"Publicado: {len(links)} stories em {log[post['slug']]['permalink']}")
@@ -148,7 +148,7 @@ def publish_stories(post, log, uid, urls, dry_run):
 def finish(post, log, uid, container, dry_run, what):
     wait_ready(container)
     if dry_run:
-        print(f"Teste ok: {what} aceito(s) pelo Instagram, mas NÃO publicado (dry run).")
+        print(f"Teste ok: {what} aceito(s) pela API, mas NÃO publicado (dry run).")
         return
     media_id = api("POST", f"{uid}/media_publish", creation_id=container)["id"]
     link = api("GET", media_id, fields="permalink").get("permalink", "")

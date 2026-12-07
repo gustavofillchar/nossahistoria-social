@@ -1,4 +1,4 @@
-"""Gera as falas de um reel com a ElevenLabs (roda na GitHub Action "Gerar voz").
+"""Gera áudios de fala com a ElevenLabs (roda na GitHub Action "Gerar voz").
 
 voz/<slug>.json: {"voice_id": "...", "model": "eleven_multilingual_v2", "lines": ["fala 1", "fala 2", ...],
                   "settings": {"stability": .5, "similarity_boost": .8, "style": .3}}

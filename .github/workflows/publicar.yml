@@ -1,4 +1,4 @@
-name: Publicar no Instagram
+name: Publicar
 
 # Sem agendamento: publica quando o posts/gatilho.json muda (o Claude faz isso quando você pede)
 # ou quando você roda manualmente pela aba Actions.
@@ -20,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: publicar-instagram
+  group: publicar
   cancel-in-progress: false
 
 jobs:
@@ -40,7 +40,7 @@ jobs:
 
       - name: Subir JPEGs (a API baixa as imagens por URL pública)
         run: |
-          git config user.name "nossahistoria-bot"
+          git config user.name "study-bot"
           git config user.email "actions@users.noreply.github.com"
           git add posts
           if ! git diff --cached --quiet; then

@@ -1,6 +1,6 @@
 name: Gerar voz
 
-# Roda quando um voz/<slug>.json é criado ou alterado (o Claude faz isso ao montar um reel narrado)
+# Roda quando um voz/<slug>.json é criado ou alterado 
 on:
   push:
     paths: ["voz/*.json"]
@@ -27,7 +27,7 @@ jobs:
         run: python scripts/gerar_voz.py
       - name: Salvar áudios
         run: |
-          git config user.name "nossahistoria-bot"
+          git config user.name "study-bot"
           git config user.email "actions@users.noreply.github.com"
           git add voz
           if ! git diff --cached --quiet; then

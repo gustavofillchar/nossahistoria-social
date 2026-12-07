@@ -8,7 +8,6 @@ Aqui ficam testes com scripts em Python, automações com GitHub Actions e integ
 
 - `scripts/`: scripts de teste
 - `.github/workflows/`: automações de exemplo
-- `exemplos/`: arquivos de exemplo
 
 ## Licença
 
