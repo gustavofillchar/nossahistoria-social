@@ -66,6 +66,10 @@ Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia
 5. Dicas práticas de roteiro (altitude, fuso, documentos, mala), sempre úteis sozinhas.
 6. Chamada para o plano grátis (1 vez por dia, em story ou no último slide).
 
+**Rodízio de regiões (pedido do Gustavo em 9/12):** intercalar, aos poucos, destinos **nacionais (Brasil)**, **América do Sul**, **Europa** e **Estados Unidos** (ex.: como fazer uma viagem de carro pelos EUA). Não repetir a mesma região em dois posts de feed seguidos.
+
+**Conteúdo de verdade, nada de encher linguiça:** cada post tem que ensinar algo útil (melhor época, quanto tempo ficar, como chegar, como montar o trajeto, erros comuns). Pesquisar em blogs e fóruns de viagem só como inspiração: **nunca citar fontes** e **nunca copiar** texto, sempre reescrever com palavras nossas. Conferir os fatos em mais de um lugar antes de usar.
+
 ## Padrão visual
 
 - Feed 1080x1350, stories 1080x1920. Fonte Figtree (800 nos títulos, 500 no texto). Azul-marinho #010F49, laranja #F04F0E, amarelo #FFC857, fundo claro #F7F6F3.
