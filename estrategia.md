@@ -68,6 +68,7 @@ Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia
 ## Padrão visual
 
 - Feed 1080x1350, stories 1080x1920. Fonte Figtree (800 nos títulos, 500 no texto). Azul-marinho #010F49, laranja #F04F0E, amarelo #FFC857, fundo claro #F7F6F3.
+- Logo: o **ícone fica sempre na versão original colorida**. Em fundo escuro, só o texto "destravel" fica branco (arquivo `arte/logo-white.png`). Nunca deixar o ícone todo branco.
 - Foto grande com degradê escuro no topo e na base, logo no canto superior esquerdo, etiqueta (pill) no canto superior direito, título grande embaixo. Ou fundo claro com cartão branco imitando a página da viagem.
 - Fotos do Unsplash pela Action (fotos/pedidos.json). Confira o local da foto na página do Unsplash antes de dar nome ao lugar.
 - Os scripts de arte ficam em `arte/` (ver `arte/LEIAME.md`).
