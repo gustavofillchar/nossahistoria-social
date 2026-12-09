@@ -1,0 +1,81 @@
+# Estratégia do Instagram do destravel (@destravel.app)
+
+Atualizado em 9/12/2026. As rodadas diárias leem este arquivo antes de criar os posts.
+
+## O que o Gustavo pediu (em palavras nossas)
+
+- Todo dia: pesquisa de tendências e novidades, e criação de **2 posts de feed** (um de manhã, um à tarde) e **pelo menos 5 stories**.
+- Formatos: carrossel quando o tema render, imagem única quando bastar, stories (1080x1920). **Sem Reels por enquanto.** O robô do repo não faz enquete nos stories: peça a resposta por direct ou nos comentários.
+- Pegar tendências de fora e **adaptar ao público brasileiro**: legendas que geram conversa, imagens que dão vontade de mandar para alguém.
+- Foco em **engajamento** (salvar, compartilhar, comentar). Não nos preocupamos com números nem métricas por enquanto.
+- Tom de quem encanta, nunca de propaganda. **Sem preços dos planos.** Linguagem simples, para público leigo, nada técnico.
+- Falar de benefícios: viagem organizada, agilidade, controle de custos, roteiro, organização das reservas que a pessoa já fez, compartilhar o roteiro com quem vai junto.
+- Chamadas para o **plano grátis** são bem-vindas: "Comece grátis", "Crie sua conta grátis", "Organize sua viagem de graça".
+- Muito conteúdo de destino: melhores destinos para 2027, onde viajar em cada época do ano, dicas de roteiro.
+- Publicar só depois do ok do Gustavo em cada peça (até combinarmos outra forma).
+
+## Conceito da marca: destravar
+
+O destravel é o app que ajuda a pessoa a **destravar**: a viagem que está parada na cabeça, o roteiro que nunca sai do papel, o destino da lista, a vontade de viajar mais. Usar o verbo de forma lúdica nas legendas e chamadas ("Qual deles você vai destravar?", "Destrave a viagem da turma", "Destrave sua viagem de graça"), como fio condutor, sem forçar em toda peça.
+
+Origem do nome (só contexto, **não fazer post sobre isso**): destravel = "des", de destravar, + "travel", viagem. Ou seja, destravar a viagem.
+
+## Regras de linguagem
+
+- Nome sempre em minúsculas: **destravel**.
+- **Nunca** dizer "IA", "inteligência artificial", "agente", "algoritmo". Quando falar da montagem automática, dizer que **o destravel monta o roteiro por você** ("os dias se organizam", "o resto se reorganiza").
+- O destravel **não busca, não vende e não faz reservas**. Ele organiza as reservas que a pessoa já fez (voo, hotel, ingressos). Nunca escrever algo que sugira que ele reserva. "Somos um app, não uma agência."
+- Frases curtas, em segunda pessoa, com humor leve e brasileiro ("conta de padaria", "áudio de 4 minutos").
+- Sem conteúdo com direitos autorais de terceiros: nada de letras de música, personagens, marcas ou telas de outros apps.
+
+## O que é grátis e o que é pago (conferido no site em 9/12/2026)
+
+Grátis, para sempre e sem cartão:
+- Viagens montadas à mão, quantas quiser
+- Roteiros prontos (modelos) para usar e mudar
+- Link do roteiro para quem vai junto (quem vai junto não paga)
+- Checklist e quanto a viagem vai custar
+
+Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia, lê as reservas em PDF e faz a **checagem de segurança** (notícias, feriados, greves, eventos e horários de trem nas datas da viagem). A checagem também existe avulsa, paga.
+=> Não dizer que a checagem de segurança é grátis. Dá para falar dela como benefício ("antes de viajar, o destravel confere greves e feriados nas suas datas"), sem citar preço.
+
+## O que a pesquisa mostrou (9/12/2026)
+
+- **Carrossel** é o formato com mais salvamentos e mais visualizações por post (Metricool, estudo 2026 com 24 milhões de posts; Socialinsider 2026). Imagem única vem perdendo alcance.
+- Capriche na **primeira arte** (gancho forte) e faça cada slide útil sozinho, porque o Instagram reexibe slides do meio.
+- **Pedir para salvar** aumenta salvamentos (+92%); **pergunta na legenda** gera mais comentários (+37%); pedir curtida não funciona (Metricool).
+- **Hashtags**: o Instagram limitou a 5 e passou a ler as palavras da legenda. Use até 3 hashtags e escreva legendas com as palavras que as pessoas buscam ("roteiro de viagem", "viajar em grupo").
+- Cerca de 70% das visualizações acontecem nos 3 primeiros dias.
+- Stories: respostas cresceram; caixas de pergunta e "isso ou aquilo" funcionam bem.
+- Tendências de viagem 2027 (Booking.com, Previsões de Viagem, nov/2026): orçamento pesa na escolha de com quem viajar; viagens de casal; experiências fora da rotina; humor do momento na escolha do destino.
+- Destinos que mais cresceram nas buscas de brasileiros para 2027 (relatório Travel Trends do Skyscanner, out/2026): Praia (Cabo Verde), Arequipa, Luanda, Alicante, Pequim, El Calafate, Uyuni, Altamira, Hanói, Bonito. Já usados em 9/12: Uyuni, El Calafate, Arequipa, Alicante.
+
+## Horários (fuso de Brasília)
+
+- Feed da manhã: **11h30–12h** (pausa do almoço). Feed da tarde: **18h30–19h** (começo do pico de 18h a 21h).
+- No Brasil, o maior uso do Instagram é das 20h à meia-noite (Opinion Box 2026); o pico global é 19h–21h (Metricool). Carrossel rende mais no domingo entre 19h e 21h.
+- Stories: espalhar entre 8h e 21h. O robô publica todos os stories de um slug em sequência, então separe em slugs diferentes quando quiser horários diferentes.
+
+## Linhas de conteúdo (alternar ao longo da semana)
+
+1. Destinos com foto (carrossel de lista, "destino do dia", "isso ou aquilo").
+2. Onde viajar em cada época do ano / feriados de 2027.
+3. Dor do viajante com humor (grupo da viagem, planilha, prints, áudios) e a solução.
+4. Benefício do produto contado como história (roteiro do seu jeito, custo sem susto, reservas organizadas num lugar só, link para quem vai junto).
+5. Dicas práticas de roteiro (altitude, fuso, documentos, mala), sempre úteis sozinhas.
+6. Chamada para o plano grátis (1 vez por dia, em story ou no último slide).
+
+## Padrão visual
+
+- Feed 1080x1350, stories 1080x1920. Fonte Figtree (800 nos títulos, 500 no texto). Azul-marinho #010F49, laranja #F04F0E, amarelo #FFC857, fundo claro #F7F6F3.
+- Foto grande com degradê escuro no topo e na base, logo no canto superior esquerdo, etiqueta (pill) no canto superior direito, título grande embaixo. Ou fundo claro com cartão branco imitando a página da viagem.
+- Fotos do Unsplash pela Action (fotos/pedidos.json). Confira o local da foto na página do Unsplash antes de dar nome ao lugar.
+- Os scripts de arte ficam em `arte/` (ver `arte/LEIAME.md`).
+
+## Rotina diária
+
+1. Ler este arquivo e os posts em `posts/` para não repetir tema nem foto.
+2. Pesquisar novidades do dia (datas comemorativas, feriados, notícias de viagem, tendências).
+3. Pedir as fotos que faltarem (poucas por vez; limite de 50 requisições/hora).
+4. Criar 2 posts de feed e 5 stories, com legenda, alt e horário sugerido. Commitar sem mexer em `posts/gatilho.json`.
+5. Mostrar tudo ao Gustavo e publicar só o que ele aprovar.
