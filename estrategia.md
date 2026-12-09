@@ -5,7 +5,7 @@ Atualizado em 9/12/2026. As rodadas diárias leem este arquivo antes de criar os
 ## O que o Gustavo pediu (em palavras nossas)
 
 - Todo dia: pesquisa de tendências e novidades, e criação de **2 posts de feed** (um de manhã, um à tarde) e **pelo menos 5 stories**.
-- Formatos: carrossel quando o tema render, imagem única quando bastar, stories (1080x1920). **Sem Reels por enquanto.** O robô do repo não faz enquete nos stories: peça a resposta por direct ou nos comentários.
+- Formatos: no feed, **variar entre imagem única e carrossel** conforme o tema pedir (não fazer só carrossel), stories (1080x1920). **Sem Reels por enquanto.** O robô do repo não faz enquete nos stories: peça a resposta por direct ou nos comentários.
 - Pegar tendências de fora e **adaptar ao público brasileiro**: legendas que geram conversa, imagens que dão vontade de mandar para alguém.
 - Foco em **engajamento** (salvar, compartilhar, comentar). Não nos preocupamos com números nem métricas por enquanto.
 - Tom de quem encanta, nunca de propaganda. **Sem preços dos planos.** Linguagem simples, para público leigo, nada técnico.
