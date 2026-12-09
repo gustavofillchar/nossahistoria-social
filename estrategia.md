@@ -22,6 +22,7 @@ Origem do nome (só contexto, **não fazer post sobre isso**): destravel = "des"
 
 ## Regras de linguagem
 
+- Nada de saudação ligada a horário ("bom dia", "boa tarde", "boa noite"), porque não sabemos a hora em que o post vai sair (pedido do Gustavo em 9/12). Cuidado também com dia da semana ("hoje é sexta", "fim de semana chegando") e qualquer referência de tempo que pode ficar errada quando o post sai.
 - Nome sempre em minúsculas: **destravel**.
 - **Nunca** dizer "IA", "inteligência artificial", "agente", "algoritmo". Quando falar da montagem automática, dizer que **o destravel monta o roteiro por você** ("os dias se organizam", "o resto se reorganiza").
 - O destravel **não busca, não vende e não faz reservas**. Ele organiza as reservas que a pessoa já fez (voo, hotel, ingressos). Nunca escrever algo que sugira que ele reserva. "Somos um app, não uma agência."
