@@ -45,8 +45,16 @@ def scrim(im, top=0.25, bottom=0.62, strength=0.88, top_strength=0.45):
     return Image.alpha_composite(im, dark)
 
 
+BRAND = os.path.join(os.path.dirname(AQUI), "brand", "logo", "")
+
+
 def logo(im, white=True, x=M, y=72, h=56):
-    lg = Image.open(os.path.join(AQUI, "") + ("logo-white.png" if white else "logo.png")).convert("RGBA")
+    """Logo oficial (brand/logo/). white=True: versão dark (ícone colorido, texto branco),
+    para foto ou fundo escuro. white=False: versão light (texto azul-marinho), para fundo claro."""
+    import cairosvg, io
+    nome = "destravel-logo-horizontal-" + ("dark" if white else "light") + ".svg"
+    png = cairosvg.svg2png(url=BRAND + nome, output_height=h * 3)
+    lg = Image.open(io.BytesIO(png)).convert("RGBA")
     lg = lg.resize((int(lg.width * h / lg.height), h), Image.LANCZOS)
     im.alpha_composite(lg, (x, y))
 

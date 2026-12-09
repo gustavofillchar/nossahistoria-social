@@ -68,8 +68,10 @@ Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia
 ## Padrão visual
 
 - Feed 1080x1350, stories 1080x1920. Fonte Figtree (800 nos títulos, 500 no texto). Azul-marinho #010F49, laranja #F04F0E, amarelo #FFC857, fundo claro #F7F6F3.
-- Logo: o **ícone fica sempre na versão original colorida**. Em fundo escuro, só o texto "destravel" fica branco (arquivo `arte/logo-white.png`). Nunca deixar o ícone todo branco.
-- Foto grande com degradê escuro no topo e na base, logo no canto superior esquerdo, etiqueta (pill) no canto superior direito, título grande embaixo. Ou fundo claro com cartão branco imitando a página da viagem.
+- Logo: usar **só os arquivos oficiais** em `brand/logo/` (SVG enviados pelo Gustavo em 9/12). Sobre foto ou área escura: `destravel-logo-horizontal-dark.svg` (ícone colorido, texto branco). Sobre fundo claro: `destravel-logo-horizontal-light.svg` (ícone colorido, texto azul-marinho). O `logo()` do `arte/kit.py` já renderiza esses dois. O **ícone fica sempre na versão original colorida**; nunca usar as versões mono (current/white/navy) nas artes, nem deixar o ícone todo branco. Versões empilhadas, wordmark e ícone sozinho ficam para casos especiais (avatar, capa).
+- **Light mode é o padrão** (pedido do Gustavo em 9/12): nada de fundo azul-marinho liso. Azul-marinho fica para texto, não para fundo.
+- **Toda arte leva foto** (Unsplash pela Action): nada de texto sobre fundo liso sem imagem. Em arte de texto, usar fundo claro com uma faixa de foto (no topo, ou dentro de um cartão).
+- Dois formatos: foto grande com degradê escuro no topo e na base, logo no canto superior esquerdo, etiqueta (pill) no canto superior direito e título grande embaixo; ou fundo claro com foto no topo (ou num cartão branco imitando a página da viagem) e texto azul-marinho.
 - Fotos do Unsplash pela Action (fotos/pedidos.json). Confira o local da foto na página do Unsplash antes de dar nome ao lugar.
 - Os scripts de arte ficam em `arte/` (ver `arte/LEIAME.md`).
 

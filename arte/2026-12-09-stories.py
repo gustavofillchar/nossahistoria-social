@@ -69,33 +69,34 @@ d.text((cx, 960), "ou", font=font(800, 56), fill=WHITE, anchor="mm")
 pill(im, "Responda no direct", right=False, y=1640, dark=True, fill=ORANGE + (255,), outline=False, size=34)
 save(im, OUT + f"{SLUG}-04.png")
 
-# 5. plano grátis
-im = canvas(H, NAVY)
-ph = photo(FOT + "jericoacoara-1.jpg", (1080, 760), (0.5, 0.5))
+# 5. plano grátis (fundo claro com foto no topo)
+im = canvas(H)
+FH = 1000
+ph = photo(FOT + "jericoacoara-1.jpg", (1080, FH), (0.5, 0.5))
 im.alpha_composite(ph, (0, 0))
-fade = Image.new("RGBA", (1080, 760), (0, 0, 0, 0))
+fade = Image.new("RGBA", (1080, FH), (0, 0, 0, 0))
 fd = ImageDraw.Draw(fade)
-for yy in range(760):
-    a = int(255 * max(0, (yy - 380) / 380) ** 1.2)
-    fd.line([(0, yy), (1080, yy)], fill=NAVY + (a,))
-for yy in range(260):
-    a = int(140 * (1 - yy / 260))
+for yy in range(FH):
+    a = int(255 * max(0, (yy - 600) / 400) ** 1.3)
+    fd.line([(0, yy), (1080, yy)], fill=LIGHT + (a,))
+for yy in range(340):
+    a = int(140 * (1 - yy / 340))
     fd.line([(0, yy), (1080, yy)], fill=(5, 10, 30, max(a, 0)))
 im.alpha_composite(fade, (0, 0))
 logo(im, y=TOP)
 pill(im, "Grátis, sem cartão", y=TOP + 4)
-headline(im, (M, 700), [("Destrave sua", WHITE), ("viagem de graça.", ORANGE)], size=96)
+headline(im, (M, 960), [("Destrave sua", NAVY), ("viagem de graça.", ORANGE)], size=96)
 items = ["Monte quantas viagens quiser, do seu jeito",
          "Use roteiros prontos e mude o que quiser",
          "Mande o link para quem vai junto",
          "Checklist e quanto a viagem vai custar"]
-y = 960
-for s in items:
+y = 1210
+for s_ in items:
     d = ImageDraw.Draw(im)
     d.ellipse((M, y + 6, M + 40, y + 46), fill=ORANGE)
     d.line([(M + 11, y + 27), (M + 18, y + 34), (M + 30, y + 19)], fill=WHITE, width=5, joint="curve")
-    yb, hb = text(im, (M + 68, y), s, weight=600, size=42, fill=WHITE, maxw=936 - 68, lh=1.22)
+    yb, hb = text(im, (M + 68, y), s_, weight=600, size=42, fill=NAVY, maxw=936 - 68, lh=1.22)
     y = yb + hb + 40
-pill(im, "Crie sua conta: link na bio", right=False, y=1430, dark=True, fill=ORANGE + (255,), outline=False, size=36)
+pill(im, "Crie sua conta: link na bio", right=False, y=y + 20, dark=True, fill=ORANGE + (255,), outline=False, size=36)
 save(im, OUT + f"{SLUG}-05.png")
 print("ok")
