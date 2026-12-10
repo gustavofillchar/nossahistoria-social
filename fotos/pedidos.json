@@ -53,5 +53,35 @@
   "query": "passport travel airport",
   "orientation": "portrait",
   "n": 2
+ },
+ "placa-stop": {
+  "query": "stop sign intersection USA",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "onibus-escolar": {
+  "query": "yellow school bus",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "placa-velocidade": {
+  "query": "speed limit sign highway",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "pedagio": {
+  "query": "highway interchange aerial USA",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "chave-carro": {
+  "query": "car key hand rental",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "semaforo": {
+  "query": "red traffic light street",
+  "orientation": "portrait",
+  "n": 2
  }
 }
