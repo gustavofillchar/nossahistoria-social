@@ -87,3 +87,7 @@ Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia
 3. Pedir as fotos que faltarem (poucas por vez; limite de 50 requisições/hora).
 4. Criar 2 posts de feed e 5 stories, com legenda, alt e horário sugerido. Commitar sem mexer em `posts/gatilho.json`.
 5. Mostrar tudo ao Gustavo e publicar só o que ele aprovar.
+
+## Aprendizados
+
+- **10/12/2026 (Metricool, posts de feed de 7 a 9/12):** alcance de 14 a 67 pessoas por post, 0 a 2 curtidas, nenhum comentário, salvamento ou compartilhamento ainda. As imagens únicas de 8/12 alcançaram 41 a 67; os carrosséis de 9/12 tinham menos de 1 dia quando foram medidos (14 e 18). Ainda é cedo para tirar conclusão: a conta está começando. Próximo passo: comparar carrossel útil (dicas para salvar) com imagem única nos próximos dias.
