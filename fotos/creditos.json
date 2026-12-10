@@ -190,5 +190,77 @@
   "autor": "Sergey Zolkin",
   "link": "https://unsplash.com/photos/person-walking-inside-aiport-ab1qgDKUN8A",
   "descricao": "person walking inside aiport"
+ },
+ "placa-stop-1": {
+  "id": "fLPFuK8sTuA",
+  "autor": "Marius Kriz",
+  "link": "https://unsplash.com/photos/melrose-avenue-street-sign-under-blue-sky-fLPFuK8sTuA",
+  "descricao": "Melrose avenue street sign under blue sky"
+ },
+ "placa-stop-2": {
+  "id": "09eVTAgRYIQ",
+  "autor": "Invisible",
+  "link": "https://unsplash.com/photos/black-and-white-view-of-a-city-street-with-buildings-09eVTAgRYIQ",
+  "descricao": "Black and white view of a city street with buildings"
+ },
+ "onibus-escolar-1": {
+  "id": "Jrrc7wXIy-E",
+  "autor": "Reba Spike",
+  "link": "https://unsplash.com/photos/a-row-of-yellow-school-buses-parked-in-a-parking-lot-Jrrc7wXIy-E",
+  "descricao": "a row of yellow school buses parked in a parking lot"
+ },
+ "onibus-escolar-2": {
+  "id": "UzKCgjEcCMc",
+  "autor": "Rafael Garcin",
+  "link": "https://unsplash.com/photos/front-view-of-a-yellow-school-bus-on-a-street-UzKCgjEcCMc",
+  "descricao": "Front view of a yellow school bus on a street"
+ },
+ "placa-velocidade-1": {
+  "id": "0U2sak-tSk4",
+  "autor": "sof bernal",
+  "link": "https://unsplash.com/photos/black-and-white-road-with-a-110-speed-limit-sign-0U2sak-tSk4",
+  "descricao": "Black and white road with a 110 speed limit sign"
+ },
+ "placa-velocidade-2": {
+  "id": "FbuhHUZ3VCY",
+  "autor": "Honney Artkongharn",
+  "link": "https://unsplash.com/photos/highway-with-a-green-sign-under-a-bright-blue-sky-FbuhHUZ3VCY",
+  "descricao": "Highway with a green sign under a bright blue sky"
+ },
+ "pedagio-1": {
+  "id": "lv8k2eGSELA",
+  "autor": "Tobias Reich",
+  "link": "https://unsplash.com/photos/a-couple-of-cars-driving-down-a-mountain-road-lv8k2eGSELA",
+  "descricao": "a couple of cars driving down a mountain road"
+ },
+ "pedagio-2": {
+  "id": "jcbtzZoJQUE",
+  "autor": "Tom Donders",
+  "link": "https://unsplash.com/photos/a-view-of-the-city-from-the-top-of-a-hill-jcbtzZoJQUE",
+  "descricao": "A view of the city from the top of a hill"
+ },
+ "chave-carro-1": {
+  "id": "EWf48MRVUNE",
+  "autor": "Roland Denes",
+  "link": "https://unsplash.com/photos/person-holding-mercedes-benz-fob-EWf48MRVUNE",
+  "descricao": "person holding Mercedes-Benz fob"
+ },
+ "chave-carro-2": {
+  "id": "pJiZUJV0Mgw",
+  "autor": "Ivan Kazlouskij",
+  "link": "https://unsplash.com/photos/a-hand-holding-a-key-pJiZUJV0Mgw",
+  "descricao": "a hand holding a key"
+ },
+ "semaforo-1": {
+  "id": "5pApbyN9rf4",
+  "autor": "Hobi industri",
+  "link": "https://unsplash.com/photos/a-man-riding-a-bike-down-a-street-next-to-a-traffic-light-5pApbyN9rf4",
+  "descricao": "a man riding a bike down a street next to a traffic light"
+ },
+ "semaforo-2": {
+  "id": "fEmR7nGt-y0",
+  "autor": "Lennart Schulz",
+  "link": "https://unsplash.com/photos/black-traffic-light-with-red-light-fEmR7nGt-y0",
+  "descricao": "black traffic light with red light"
  }
 }
