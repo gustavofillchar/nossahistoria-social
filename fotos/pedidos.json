@@ -83,5 +83,60 @@
   "query": "red traffic light street",
   "orientation": "portrait",
   "n": 2
+ },
+ "londres-inverno": {
+  "query": "London winter street Christmas lights",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "paris-inverno": {
+  "query": "Paris winter Eiffel Tower cold",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "louvre": {
+  "query": "Louvre museum pyramid Paris",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "fogos-londres": {
+  "query": "London New Year fireworks Thames London Eye",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "atacama": {
+  "query": "Valle de la Luna Atacama desert",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "el-tatio": {
+  "query": "El Tatio geysers sunrise",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "laguna-altiplanica": {
+  "query": "Laguna Miscanti Atacama altiplanic lagoon",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "mala-viagem": {
+  "query": "suitcase packing travel clothes",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "bariloche": {
+  "query": "Bariloche Nahuel Huapi lake",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "gramado": {
+  "query": "Gramado Brazil Christmas lights",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "planejar-viagem": {
+  "query": "planning trip notebook map coffee",
+  "orientation": "portrait",
+  "n": 2
  }
 }
