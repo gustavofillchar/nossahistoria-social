@@ -90,4 +90,5 @@ Pago (plano por viagem ou anual): o destravel monta e ajusta o roteiro dia a dia
 
 ## Aprendizados
 
+- **11/12/2026 (Metricool, posts de feed de 7 a 10/12):** alcance de 13 a 75 pessoas por post e 33 a 115 visualizações; 0 a 2 curtidas, ainda nenhum comentário, salvamento, compartilhamento ou seguidor vindo de post. Os carrosséis de 9/12 (destinos 2027 e grupo da viagem) chegaram a 46 e 53 pessoas com 108 e 97 visualizações, ou seja, cerca de 2 visualizações por pessoa: quem vê passa os slides. As imagens únicas de 8/12 ficaram perto de 1,5. Os posts de 10/12 tinham menos de 1 dia (Lençóis 33, EUA 13). Seguir com carrossel útil e pedir para salvar; testar perguntas mais diretas na legenda para puxar o primeiro comentário.
 - **10/12/2026 (Metricool, posts de feed de 7 a 9/12):** alcance de 14 a 67 pessoas por post, 0 a 2 curtidas, nenhum comentário, salvamento ou compartilhamento ainda. As imagens únicas de 8/12 alcançaram 41 a 67; os carrosséis de 9/12 tinham menos de 1 dia quando foram medidos (14 e 18). Ainda é cedo para tirar conclusão: a conta está começando. Próximo passo: comparar carrossel útil (dicas para salvar) com imagem única nos próximos dias.
