@@ -138,5 +138,50 @@
   "query": "planning trip notebook map coffee",
   "orientation": "portrait",
   "n": 2
+ },
+ "praia-brasil": {
+  "query": "Brazil beach aerial turquoise",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "serra-brasil": {
+  "query": "Brazil mountains road green hills",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "cachoeira-brasil": {
+  "query": "Brazil waterfall",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "carnaval": {
+  "query": "Brazil carnival street confetti",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "restaurante-eua": {
+  "query": "American diner restaurant interior",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "nova-york": {
+  "query": "New York City street yellow taxi",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "sintra": {
+  "query": "Sintra Pena Palace",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "mapa-celular": {
+  "query": "phone map navigation travel street",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "viajante-mochila": {
+  "query": "traveler backpack looking at view",
+  "orientation": "portrait",
+  "n": 2
  }
 }
