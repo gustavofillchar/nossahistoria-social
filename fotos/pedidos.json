@@ -233,5 +233,20 @@
   "query": "crystal clear river fish snorkeling brazil",
   "orientation": "portrait",
   "n": 2
+ },
+ "bonito-gruta": {
+  "query": "gruta do lago azul bonito",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "bonito-rio-da-prata": {
+  "query": "rio da prata bonito brasil",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "bonito-brasil": {
+  "query": "bonito brasil",
+  "orientation": "portrait",
+  "n": 3
  }
 }
