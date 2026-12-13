@@ -223,5 +223,15 @@
   "query": "travel checklist packing",
   "orientation": "portrait",
   "n": 2
+ },
+ "nova-york-natal": {
+  "query": "new york christmas tree rockefeller",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "rio-cristalino": {
+  "query": "crystal clear river fish snorkeling brazil",
+  "orientation": "portrait",
+  "n": 2
  }
 }
