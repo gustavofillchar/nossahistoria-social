@@ -183,5 +183,45 @@
   "query": "traveler backpack looking at view",
   "orientation": "portrait",
   "n": 2
+ },
+ "machu-picchu": {
+  "query": "machu picchu",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "cusco": {
+  "query": "cusco peru street",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "trem-peru": {
+  "query": "peru rail train andes",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "bonito-flutuacao": {
+  "query": "bonito mato grosso do sul river snorkeling",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "buenos-aires": {
+  "query": "buenos aires",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "santiago-chile": {
+  "query": "santiago chile city andes",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "aeroporto": {
+  "query": "airport travel documents",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "checklist-viagem": {
+  "query": "travel checklist packing",
+  "orientation": "portrait",
+  "n": 2
  }
 }
