@@ -288,5 +288,15 @@
   "query": "beach northeast brazil coconut",
   "orientation": "portrait",
   "n": 2
+ },
+ "jalapao-dunas": {
+  "query": "jalapao tocantins",
+  "orientation": "portrait",
+  "n": 4
+ },
+ "fervedouro": {
+  "query": "fervedouro jalapao",
+  "orientation": "portrait",
+  "n": 2
  }
 }
