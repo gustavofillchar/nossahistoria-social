@@ -248,5 +248,45 @@
   "query": "bonito brasil",
   "orientation": "portrait",
   "n": 3
+ },
+ "europa-frio": {
+  "query": "winter coat scarf europe street",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "lisboa-inverno": {
+  "query": "lisbon tram winter",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "praga-inverno": {
+  "query": "prague winter",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "colonia-sacramento": {
+  "query": "colonia del sacramento uruguay",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "jalapao": {
+  "query": "jalapao brazil",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "cartao-viagem": {
+  "query": "credit card travel phone",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "natal-neve": {
+  "query": "christmas market snow europe",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "praia-nordeste": {
+  "query": "beach northeast brazil coconut",
+  "orientation": "portrait",
+  "n": 2
  }
 }
