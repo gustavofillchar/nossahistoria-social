@@ -358,5 +358,20 @@
   "query": "poco azul chapada diamantina",
   "orientation": "portrait",
   "n": 2
+ },
+ "pai-inacio": {
+  "query": "morro do pai inacio",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "vale-do-capao": {
+  "query": "vale do capao bahia",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "chapada-bahia": {
+  "query": "chapada diamantina waterfall",
+  "orientation": "portrait",
+  "n": 4
  }
 }
