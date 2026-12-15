@@ -338,5 +338,25 @@
   "query": "passport boarding airport",
   "orientation": "portrait",
   "n": 2
+ },
+ "vale-do-pati": {
+  "query": "vale do pati",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "cachoeira-fumaca": {
+  "query": "cachoeira da fumaca chapada",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "lencois-bahia": {
+  "query": "lencois bahia",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "poco-azul": {
+  "query": "poco azul chapada diamantina",
+  "orientation": "portrait",
+  "n": 2
  }
 }
