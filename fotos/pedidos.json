@@ -30,9 +30,9 @@
   "n": 3
  },
  "amigos-viagem": {
-  "query": "friends travel together laughing",
+  "query": "friends looking at phone travel",
   "orientation": "portrait",
-  "n": 3
+  "n": 2
  },
  "estrada-eua": {
   "query": "empty desert highway road trip USA",
@@ -296,6 +296,46 @@
  },
  "fervedouro": {
   "query": "fervedouro jalapao",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "jalapao-to": {
+  "query": "jalapao dunes tocantins brazil",
+  "orientation": "portrait",
+  "n": 4
+ },
+ "mateiros": {
+  "query": "mateiros tocantins",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "chapada-diamantina": {
+  "query": "chapada diamantina",
+  "orientation": "portrait",
+  "n": 4
+ },
+ "grand-canyon": {
+  "query": "grand canyon south rim",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "cartagena": {
+  "query": "cartagena colombia old town",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "hotel-quarto": {
+  "query": "hotel room bed window",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "apartamento-viagem": {
+  "query": "apartment living room kitchen cozy",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "passaporte-aeroporto": {
+  "query": "passport boarding airport",
   "orientation": "portrait",
   "n": 2
  }
