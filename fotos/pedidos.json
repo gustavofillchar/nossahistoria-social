@@ -25,8 +25,8 @@
   "n": 3
  },
  "jericoacoara": {
-  "query": "Jericoacoara",
-  "orientation": "landscape",
+  "query": "jericoacoara",
+  "orientation": "portrait",
   "n": 3
  },
  "amigos-viagem": {
@@ -90,7 +90,7 @@
   "n": 3
  },
  "paris-inverno": {
-  "query": "Paris winter Eiffel Tower cold",
+  "query": "paris winter seine",
   "orientation": "portrait",
   "n": 3
  },
@@ -373,5 +373,45 @@
   "query": "chapada diamantina waterfall",
   "orientation": "portrait",
   "n": 4
+ },
+ "perito-moreno": {
+  "query": "perito moreno glacier",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "fitz-roy": {
+  "query": "fitz roy el chalten",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "patagonia-trilha": {
+  "query": "patagonia hiking trail argentina",
+  "orientation": "portrait",
+  "n": 3
+ },
+ "louvre-palacio": {
+  "query": "louvre palace paris",
+  "orientation": "portrait",
+  "n": 4
+ },
+ "adaptador-tomada": {
+  "query": "travel power adapter plug",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "aviao-janela": {
+  "query": "airplane window seat view",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "aviao-corredor": {
+  "query": "airplane cabin aisle",
+  "orientation": "portrait",
+  "n": 2
+ },
+ "reservas-viagem": {
+  "query": "travel planning notebook passport",
+  "orientation": "portrait",
+  "n": 2
  }
 }
