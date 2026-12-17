@@ -135,9 +135,9 @@
     "n": 3
   },
   "planejar-viagem": {
-    "query": "planning trip notebook map coffee",
+    "query": "travel planning map notebook",
     "orientation": "portrait",
-    "n": 2
+    "n": 4
   },
   "praia-brasil": {
     "query": "Brazil beach aerial turquoise",
@@ -463,5 +463,20 @@
     "query": "toiletries travel bottles",
     "n": 4,
     "orientation": "portrait"
+  },
+  "necessaire": {
+    "query": "toiletry bag",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "frascos-viagem": {
+    "query": "small travel bottles",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "lista-viagem": {
+    "query": "travel packing list notebook",
+    "orientation": "portrait",
+    "n": 4
   }
 }
