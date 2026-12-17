@@ -1,417 +1,467 @@
 {
- "bonito-ms": {
-  "query": "Bonito Mato Grosso do Sul crystal clear river",
-  "orientation": "portrait",
-  "n": 3
- },
- "el-calafate": {
-  "query": "Perito Moreno glacier",
-  "orientation": "portrait",
-  "n": 3
- },
- "uyuni": {
-  "query": "Salar de Uyuni",
-  "orientation": "portrait",
-  "n": 3
- },
- "arequipa": {
-  "query": "Arequipa Peru",
-  "orientation": "portrait",
-  "n": 3
- },
- "alicante": {
-  "query": "Alicante Spain coast",
-  "orientation": "portrait",
-  "n": 3
- },
- "jericoacoara": {
-  "query": "jericoacoara",
-  "orientation": "portrait",
-  "n": 3
- },
- "amigos-viagem": {
-  "query": "friends looking at phone travel",
-  "orientation": "portrait",
-  "n": 2
- },
- "estrada-eua": {
-  "query": "empty desert highway road trip USA",
-  "orientation": "portrait",
-  "n": 3
- },
- "lencois-maranhenses": {
-  "query": "Lencois Maranhenses lagoons dunes",
-  "orientation": "portrait",
-  "n": 3
- },
- "porto-portugal": {
-  "query": "Porto Portugal Ribeira Douro",
-  "orientation": "portrait",
-  "n": 3
- },
- "passaporte": {
-  "query": "passport travel airport",
-  "orientation": "portrait",
-  "n": 2
- },
- "placa-stop": {
-  "query": "stop sign intersection USA",
-  "orientation": "portrait",
-  "n": 2
- },
- "onibus-escolar": {
-  "query": "yellow school bus",
-  "orientation": "portrait",
-  "n": 2
- },
- "placa-velocidade": {
-  "query": "speed limit sign highway",
-  "orientation": "portrait",
-  "n": 2
- },
- "pedagio": {
-  "query": "highway interchange aerial USA",
-  "orientation": "portrait",
-  "n": 2
- },
- "chave-carro": {
-  "query": "car key hand rental",
-  "orientation": "portrait",
-  "n": 2
- },
- "semaforo": {
-  "query": "red traffic light street",
-  "orientation": "portrait",
-  "n": 2
- },
- "londres-inverno": {
-  "query": "London winter street Christmas lights",
-  "orientation": "portrait",
-  "n": 3
- },
- "paris-inverno": {
-  "query": "paris winter seine",
-  "orientation": "portrait",
-  "n": 3
- },
- "louvre": {
-  "query": "Louvre museum pyramid Paris",
-  "orientation": "portrait",
-  "n": 2
- },
- "fogos-londres": {
-  "query": "London New Year fireworks Thames London Eye",
-  "orientation": "portrait",
-  "n": 2
- },
- "atacama": {
-  "query": "Valle de la Luna Atacama desert",
-  "orientation": "portrait",
-  "n": 3
- },
- "el-tatio": {
-  "query": "El Tatio geysers sunrise",
-  "orientation": "portrait",
-  "n": 2
- },
- "laguna-altiplanica": {
-  "query": "Laguna Miscanti Atacama altiplanic lagoon",
-  "orientation": "portrait",
-  "n": 2
- },
- "mala-viagem": {
-  "query": "suitcase packing travel clothes",
-  "orientation": "portrait",
-  "n": 2
- },
- "bariloche": {
-  "query": "Bariloche Nahuel Huapi lake",
-  "orientation": "portrait",
-  "n": 3
- },
- "gramado": {
-  "query": "Gramado Brazil Christmas lights",
-  "orientation": "portrait",
-  "n": 3
- },
- "planejar-viagem": {
-  "query": "planning trip notebook map coffee",
-  "orientation": "portrait",
-  "n": 2
- },
- "praia-brasil": {
-  "query": "Brazil beach aerial turquoise",
-  "orientation": "portrait",
-  "n": 3
- },
- "serra-brasil": {
-  "query": "Brazil mountains road green hills",
-  "orientation": "portrait",
-  "n": 2
- },
- "cachoeira-brasil": {
-  "query": "Brazil waterfall",
-  "orientation": "portrait",
-  "n": 2
- },
- "carnaval": {
-  "query": "Brazil carnival street confetti",
-  "orientation": "portrait",
-  "n": 2
- },
- "restaurante-eua": {
-  "query": "American diner restaurant interior",
-  "orientation": "portrait",
-  "n": 2
- },
- "nova-york": {
-  "query": "New York City street yellow taxi",
-  "orientation": "portrait",
-  "n": 3
- },
- "sintra": {
-  "query": "Sintra Pena Palace",
-  "orientation": "portrait",
-  "n": 3
- },
- "mapa-celular": {
-  "query": "phone map navigation travel street",
-  "orientation": "portrait",
-  "n": 2
- },
- "viajante-mochila": {
-  "query": "traveler backpack looking at view",
-  "orientation": "portrait",
-  "n": 2
- },
- "machu-picchu": {
-  "query": "machu picchu",
-  "orientation": "portrait",
-  "n": 3
- },
- "cusco": {
-  "query": "cusco peru street",
-  "orientation": "portrait",
-  "n": 2
- },
- "trem-peru": {
-  "query": "peru rail train andes",
-  "orientation": "portrait",
-  "n": 2
- },
- "bonito-flutuacao": {
-  "query": "bonito mato grosso do sul river snorkeling",
-  "orientation": "portrait",
-  "n": 3
- },
- "buenos-aires": {
-  "query": "buenos aires",
-  "orientation": "portrait",
-  "n": 2
- },
- "santiago-chile": {
-  "query": "santiago chile city andes",
-  "orientation": "portrait",
-  "n": 2
- },
- "aeroporto": {
-  "query": "airport travel documents",
-  "orientation": "portrait",
-  "n": 2
- },
- "checklist-viagem": {
-  "query": "travel checklist packing",
-  "orientation": "portrait",
-  "n": 2
- },
- "nova-york-natal": {
-  "query": "new york christmas tree rockefeller",
-  "orientation": "portrait",
-  "n": 2
- },
- "rio-cristalino": {
-  "query": "crystal clear river fish snorkeling brazil",
-  "orientation": "portrait",
-  "n": 2
- },
- "bonito-gruta": {
-  "query": "gruta do lago azul bonito",
-  "orientation": "portrait",
-  "n": 2
- },
- "bonito-rio-da-prata": {
-  "query": "rio da prata bonito brasil",
-  "orientation": "portrait",
-  "n": 2
- },
- "bonito-brasil": {
-  "query": "bonito brasil",
-  "orientation": "portrait",
-  "n": 3
- },
- "europa-frio": {
-  "query": "winter coat scarf europe street",
-  "orientation": "portrait",
-  "n": 3
- },
- "lisboa-inverno": {
-  "query": "lisbon tram winter",
-  "orientation": "portrait",
-  "n": 2
- },
- "praga-inverno": {
-  "query": "prague winter",
-  "orientation": "portrait",
-  "n": 2
- },
- "colonia-sacramento": {
-  "query": "colonia del sacramento uruguay",
-  "orientation": "portrait",
-  "n": 3
- },
- "jalapao": {
-  "query": "jalapao brazil",
-  "orientation": "portrait",
-  "n": 3
- },
- "cartao-viagem": {
-  "query": "credit card travel phone",
-  "orientation": "portrait",
-  "n": 2
- },
- "natal-neve": {
-  "query": "christmas market snow europe",
-  "orientation": "portrait",
-  "n": 2
- },
- "praia-nordeste": {
-  "query": "beach northeast brazil coconut",
-  "orientation": "portrait",
-  "n": 2
- },
- "jalapao-dunas": {
-  "query": "jalapao tocantins",
-  "orientation": "portrait",
-  "n": 4
- },
- "fervedouro": {
-  "query": "fervedouro jalapao",
-  "orientation": "portrait",
-  "n": 2
- },
- "jalapao-to": {
-  "query": "jalapao dunes tocantins brazil",
-  "orientation": "portrait",
-  "n": 4
- },
- "mateiros": {
-  "query": "mateiros tocantins",
-  "orientation": "portrait",
-  "n": 2
- },
- "chapada-diamantina": {
-  "query": "chapada diamantina",
-  "orientation": "portrait",
-  "n": 4
- },
- "grand-canyon": {
-  "query": "grand canyon south rim",
-  "orientation": "portrait",
-  "n": 3
- },
- "cartagena": {
-  "query": "cartagena colombia old town",
-  "orientation": "portrait",
-  "n": 3
- },
- "hotel-quarto": {
-  "query": "hotel room bed window",
-  "orientation": "portrait",
-  "n": 2
- },
- "apartamento-viagem": {
-  "query": "apartment living room kitchen cozy",
-  "orientation": "portrait",
-  "n": 2
- },
- "passaporte-aeroporto": {
-  "query": "passport boarding airport",
-  "orientation": "portrait",
-  "n": 2
- },
- "vale-do-pati": {
-  "query": "vale do pati",
-  "orientation": "portrait",
-  "n": 3
- },
- "cachoeira-fumaca": {
-  "query": "cachoeira da fumaca chapada",
-  "orientation": "portrait",
-  "n": 2
- },
- "lencois-bahia": {
-  "query": "lencois bahia",
-  "orientation": "portrait",
-  "n": 3
- },
- "poco-azul": {
-  "query": "poco azul chapada diamantina",
-  "orientation": "portrait",
-  "n": 2
- },
- "pai-inacio": {
-  "query": "morro do pai inacio",
-  "orientation": "portrait",
-  "n": 3
- },
- "vale-do-capao": {
-  "query": "vale do capao bahia",
-  "orientation": "portrait",
-  "n": 3
- },
- "chapada-bahia": {
-  "query": "chapada diamantina waterfall",
-  "orientation": "portrait",
-  "n": 4
- },
- "perito-moreno": {
-  "query": "perito moreno glacier",
-  "orientation": "portrait",
-  "n": 3
- },
- "fitz-roy": {
-  "query": "fitz roy el chalten",
-  "orientation": "portrait",
-  "n": 3
- },
- "patagonia-trilha": {
-  "query": "patagonia hiking trail argentina",
-  "orientation": "portrait",
-  "n": 3
- },
- "louvre-palacio": {
-  "query": "louvre palace paris",
-  "orientation": "portrait",
-  "n": 4
- },
- "adaptador-tomada": {
-  "query": "travel power adapter plug",
-  "orientation": "portrait",
-  "n": 2
- },
- "aviao-janela": {
-  "query": "airplane window seat view",
-  "orientation": "portrait",
-  "n": 2
- },
- "aviao-corredor": {
-  "query": "airplane cabin aisle",
-  "orientation": "portrait",
-  "n": 2
- },
- "reservas-viagem": {
-  "query": "travel planning notebook passport",
-  "orientation": "portrait",
-  "n": 2
- }
+  "bonito-ms": {
+    "query": "Bonito Mato Grosso do Sul crystal clear river",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "el-calafate": {
+    "query": "Perito Moreno glacier",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "uyuni": {
+    "query": "Salar de Uyuni",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "arequipa": {
+    "query": "Arequipa Peru",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "alicante": {
+    "query": "Alicante Spain coast",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "jericoacoara": {
+    "query": "jericoacoara",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "amigos-viagem": {
+    "query": "friends looking at phone travel",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "estrada-eua": {
+    "query": "empty desert highway road trip USA",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "lencois-maranhenses": {
+    "query": "Lencois Maranhenses lagoons dunes",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "porto-portugal": {
+    "query": "Porto Portugal Ribeira Douro",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "passaporte": {
+    "query": "passport travel airport",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "placa-stop": {
+    "query": "stop sign intersection USA",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "onibus-escolar": {
+    "query": "yellow school bus",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "placa-velocidade": {
+    "query": "speed limit sign highway",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "pedagio": {
+    "query": "highway interchange aerial USA",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "chave-carro": {
+    "query": "car key hand rental",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "semaforo": {
+    "query": "red traffic light street",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "londres-inverno": {
+    "query": "London winter street Christmas lights",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "paris-inverno": {
+    "query": "paris winter seine",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "louvre": {
+    "query": "Louvre museum pyramid Paris",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "fogos-londres": {
+    "query": "London New Year fireworks Thames London Eye",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "atacama": {
+    "query": "Valle de la Luna Atacama desert",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "el-tatio": {
+    "query": "El Tatio geysers sunrise",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "laguna-altiplanica": {
+    "query": "Laguna Miscanti Atacama altiplanic lagoon",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "mala-viagem": {
+    "query": "suitcase packing travel clothes",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "bariloche": {
+    "query": "Bariloche Nahuel Huapi lake",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "gramado": {
+    "query": "Gramado Brazil Christmas lights",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "planejar-viagem": {
+    "query": "planning trip notebook map coffee",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "praia-brasil": {
+    "query": "Brazil beach aerial turquoise",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "serra-brasil": {
+    "query": "Brazil mountains road green hills",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "cachoeira-brasil": {
+    "query": "Brazil waterfall",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "carnaval": {
+    "query": "Brazil carnival street confetti",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "restaurante-eua": {
+    "query": "American diner restaurant interior",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "nova-york": {
+    "query": "New York City street yellow taxi",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "sintra": {
+    "query": "Sintra Pena Palace",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "mapa-celular": {
+    "query": "phone map navigation travel street",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "viajante-mochila": {
+    "query": "traveler backpack looking at view",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "machu-picchu": {
+    "query": "machu picchu",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "cusco": {
+    "query": "cusco peru street",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "trem-peru": {
+    "query": "peru rail train andes",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "bonito-flutuacao": {
+    "query": "bonito mato grosso do sul river snorkeling",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "buenos-aires": {
+    "query": "buenos aires",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "santiago-chile": {
+    "query": "santiago chile city andes",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "aeroporto": {
+    "query": "airport travel documents",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "checklist-viagem": {
+    "query": "travel checklist packing",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "nova-york-natal": {
+    "query": "new york christmas tree rockefeller",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "rio-cristalino": {
+    "query": "crystal clear river fish snorkeling brazil",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "bonito-gruta": {
+    "query": "gruta do lago azul bonito",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "bonito-rio-da-prata": {
+    "query": "rio da prata bonito brasil",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "bonito-brasil": {
+    "query": "bonito brasil",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "europa-frio": {
+    "query": "winter coat scarf europe street",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "lisboa-inverno": {
+    "query": "lisbon tram winter",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "praga-inverno": {
+    "query": "prague winter",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "colonia-sacramento": {
+    "query": "colonia del sacramento uruguay",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "jalapao": {
+    "query": "jalapao brazil",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "cartao-viagem": {
+    "query": "credit card travel phone",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "natal-neve": {
+    "query": "christmas market snow europe",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "praia-nordeste": {
+    "query": "beach northeast brazil coconut",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "jalapao-dunas": {
+    "query": "jalapao tocantins",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "fervedouro": {
+    "query": "fervedouro jalapao",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "jalapao-to": {
+    "query": "jalapao dunes tocantins brazil",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "mateiros": {
+    "query": "mateiros tocantins",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "chapada-diamantina": {
+    "query": "chapada diamantina",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "grand-canyon": {
+    "query": "grand canyon south rim",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "cartagena": {
+    "query": "cartagena colombia old town",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "hotel-quarto": {
+    "query": "hotel room bed window",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "apartamento-viagem": {
+    "query": "apartment living room kitchen cozy",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "passaporte-aeroporto": {
+    "query": "passport boarding airport",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "vale-do-pati": {
+    "query": "vale do pati",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "cachoeira-fumaca": {
+    "query": "cachoeira da fumaca chapada",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "lencois-bahia": {
+    "query": "lencois bahia",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "poco-azul": {
+    "query": "poco azul chapada diamantina",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "pai-inacio": {
+    "query": "morro do pai inacio",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "vale-do-capao": {
+    "query": "vale do capao bahia",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "chapada-bahia": {
+    "query": "chapada diamantina waterfall",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "perito-moreno": {
+    "query": "perito moreno glacier",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "fitz-roy": {
+    "query": "fitz roy el chalten",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "patagonia-trilha": {
+    "query": "patagonia hiking trail argentina",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "louvre-palacio": {
+    "query": "louvre palace paris",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "adaptador-tomada": {
+    "query": "travel power adapter plug",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "aviao-janela": {
+    "query": "airplane window seat view",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "aviao-corredor": {
+    "query": "airplane cabin aisle",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "reservas-viagem": {
+    "query": "travel planning notebook passport",
+    "orientation": "portrait",
+    "n": 2
+  },
+  "noronha-dois-irmaos": {
+    "query": "Fernando de Noronha Dois Irmaos",
+    "n": 5,
+    "orientation": "portrait"
+  },
+  "noronha-praia": {
+    "query": "Fernando de Noronha beach",
+    "n": 6,
+    "orientation": "portrait"
+  },
+  "noronha-piscina": {
+    "query": "Fernando de Noronha natural pool",
+    "n": 4,
+    "orientation": "portrait"
+  },
+  "noronha-mar": {
+    "query": "Noronha snorkeling turtle",
+    "n": 4,
+    "orientation": "portrait"
+  },
+  "yosemite-vale": {
+    "query": "Yosemite valley",
+    "n": 5,
+    "orientation": "portrait"
+  },
+  "zion-canyon": {
+    "query": "Zion national park",
+    "n": 4,
+    "orientation": "portrait"
+  },
+  "fontana-trevi": {
+    "query": "Trevi fountain Rome",
+    "n": 5,
+    "orientation": "portrait"
+  },
+  "nascer-do-sol": {
+    "query": "sunrise ocean",
+    "n": 3,
+    "orientation": "portrait"
+  },
+  "por-do-sol": {
+    "query": "sunset beach silhouette",
+    "n": 3,
+    "orientation": "portrait"
+  },
+  "liquidos-mala": {
+    "query": "toiletries travel bottles",
+    "n": 4,
+    "orientation": "portrait"
+  }
 }
