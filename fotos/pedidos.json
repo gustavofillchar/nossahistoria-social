@@ -533,5 +533,35 @@
     "query": "travel planning notebook",
     "orientation": "portrait",
     "n": 4
+  },
+  "maragogi-alagoas": {
+    "query": "maragogi alagoas",
+    "orientation": "portrait",
+    "n": 6
+  },
+  "alagoas-praia": {
+    "query": "alagoas brazil beach",
+    "orientation": "portrait",
+    "n": 6
+  },
+  "liberty-harbor": {
+    "query": "statue of liberty new york harbor",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "euro-moedas": {
+    "query": "euro coins",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "mala-aeroporto": {
+    "query": "suitcase airport",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "caderno-viagem": {
+    "query": "notebook map coffee",
+    "orientation": "portrait",
+    "n": 4
   }
 }
