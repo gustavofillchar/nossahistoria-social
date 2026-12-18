@@ -478,5 +478,60 @@
     "query": "travel packing list notebook",
     "orientation": "portrait",
     "n": 4
+  },
+  "maragogi-gales": {
+    "query": "maragogi",
+    "orientation": "portrait",
+    "n": 6
+  },
+  "piscina-natural-alagoas": {
+    "query": "natural pool coral reef alagoas",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "alfama-lisboa": {
+    "query": "alfama lisbon",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "madrid-centro": {
+    "query": "madrid plaza",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "toledo-espanha": {
+    "query": "toledo spain",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "cidade-europa": {
+    "query": "european old town street",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "passaporte-europa": {
+    "query": "passport travel map",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "estatua-liberdade": {
+    "query": "statue of liberty",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "moedas-europa": {
+    "query": "banknotes coins currency travel",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "mala-de-mao": {
+    "query": "carry on suitcase",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "viagem-custo": {
+    "query": "travel planning notebook",
+    "orientation": "portrait",
+    "n": 4
   }
 }
