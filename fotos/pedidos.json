@@ -563,5 +563,10 @@
     "query": "travel map planning",
     "orientation": "portrait",
     "n": 3
+  },
+  "passaporte-celular": {
+    "query": "passport and phone travel",
+    "orientation": "portrait",
+    "n": 3
   }
 }
