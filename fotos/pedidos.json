@@ -515,7 +515,7 @@
     "n": 4
   },
   "estatua-liberdade": {
-    "query": "statue of liberty",
+    "query": "Statue of Liberty",
     "orientation": "portrait",
     "n": 4
   },
@@ -563,5 +563,60 @@
     "query": "notebook map coffee",
     "orientation": "portrait",
     "n": 4
+  },
+  "valparaiso-ascensor": {
+    "query": "Valparaiso funicular",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "valparaiso-cerro": {
+    "query": "Valparaiso Chile colorful houses hill",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "cajon-maipo": {
+    "query": "Cajon del Maipo",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "embalse-yeso": {
+    "query": "Embalse El Yeso",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "vinhedo-casablanca": {
+    "query": "Casablanca valley vineyard Chile",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "santiago-andes": {
+    "query": "Santiago Chile Andes mountains",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "vina-del-mar": {
+    "query": "Vina del Mar Chile",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "ferry-nova-york": {
+    "query": "Staten Island Ferry",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "ilha-grande": {
+    "query": "Ilha Grande Brazil",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "lisboa-comercio": {
+    "query": "Praca do Comercio Lisbon",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "mapa-viagem": {
+    "query": "travel map planning",
+    "orientation": "portrait",
+    "n": 3
   }
 }
