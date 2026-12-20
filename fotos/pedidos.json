@@ -568,5 +568,30 @@
     "query": "passport and phone travel",
     "orientation": "portrait",
     "n": 3
+  },
+  "porto-ribeira": {
+    "query": "Porto Ribeira Douro river",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "ponte-luis": {
+    "query": "Dom Luis I bridge Porto",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "sao-bento-azulejos": {
+    "query": "Sao Bento station azulejos Porto",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "douro-vale": {
+    "query": "Douro valley vineyards terraces",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "gramado-natal": {
+    "query": "Gramado Brazil Christmas lights",
+    "orientation": "portrait",
+    "n": 4
   }
 }
