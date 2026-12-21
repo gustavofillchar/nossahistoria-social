@@ -593,5 +593,50 @@
     "query": "Gramado Brazil Christmas lights",
     "orientation": "portrait",
     "n": 4
+  },
+  "buenos-aires-san-telmo": {
+    "query": "San Telmo Buenos Aires",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "buenos-aires-recoleta": {
+    "query": "Recoleta Buenos Aires",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "buenos-aires-palermo": {
+    "query": "Palermo Buenos Aires park",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "la-boca": {
+    "query": "La Boca Buenos Aires colorful houses",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "museu-prado": {
+    "query": "Museo del Prado Madrid",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "alter-do-chao": {
+    "query": "Alter do Chao Para",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "times-square": {
+    "query": "Times Square New York night",
+    "orientation": "portrait",
+    "n": 4
+  },
+  "miami-praia": {
+    "query": "Miami Beach ocean",
+    "orientation": "portrait",
+    "n": 3
+  },
+  "amigos-celular": {
+    "query": "friends planning trip together",
+    "orientation": "portrait",
+    "n": 3
   }
 }
